@@ -1,6 +1,6 @@
 cask "yotei" do
-  version "0.1.3"
-  sha256 "f19e52dec338e018199cec0fda2b542429412f1826c5e438059f8d3fc507d251"
+  version "0.1.4"
+  sha256 "015c9ffcc4085b3d0b546fe4d3c43444cb8776147f24535d9dee88c403a88386"
 
   url "https://github.com/AboulEinein/yotei/releases/download/v#{version}/Yotei-#{version}-arm64.dmg"
   name "Yotei"
@@ -13,7 +13,7 @@ cask "yotei" do
   end
 
   auto_updates true
-  depends_on macos: ">= :sequoia"
+  depends_on macos: :sequoia
   depends_on arch: :arm64
 
   app "Yotei.app"
