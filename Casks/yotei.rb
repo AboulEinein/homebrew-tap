@@ -1,6 +1,6 @@
 cask "yotei" do
-  version "0.1.6"
-  sha256 "27b9ebb55469a32fb02e80a485b0315779fc022b0943df94471f46f3e826407a"
+  version "0.1.7"
+  sha256 "602526e8e04de94898ac3a0678ee80a7f5c6b56d23af4f740414a5c708d120d0"
 
   url "https://github.com/AboulEinein/yotei/releases/download/v#{version}/Yotei-#{version}-arm64.dmg"
   name "Yotei"
